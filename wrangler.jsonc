@@ -1,14 +1,8 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "epsteinchileweb",
-  "main": "./dist/_worker.js/index.js",
   "compatibility_date": "2026-11-17",
-  "compatibility_flags": ["global_fetch_strictly_public"],
   "assets": {
-    "binding": "ASSETS",
     "directory": "./dist"
-  },
-  "observability": {
-    "enabled": true
   }
 }
