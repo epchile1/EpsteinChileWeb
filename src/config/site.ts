@@ -82,7 +82,7 @@ export const siteConfig = {
     popularTopics: {
       title: "Los artículos más populares",
       description: "Los artículos más vistos por la comunidad",
-      tags: ["Donald Trump", "VPS", "Blogging"],
+      tags: ["Donald Trump", "Bill Clinton", "Elon Musk", "Joe Biden"],
       postsPerTag: 4,
     },
 
