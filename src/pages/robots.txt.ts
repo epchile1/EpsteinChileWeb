@@ -1,7 +1,7 @@
 import type { APIContext } from "astro";
 
 export function GET({ site }: APIContext) {
-  const origin = site ?? new URL("https://www.bitdoze.com");
+  const origin = site ?? new URL("https://epsteinchile.com");
   const sitemap = new URL("sitemap-index.xml", origin).toString();
 
   return new Response(

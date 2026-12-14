@@ -42,7 +42,7 @@ export const siteConfig = {
     secondaryCta: { label: "Revisa la línea de tiempo", href: "#learning-paths" },
     /** Labels for the proof counts; `author` is used when the count is 1. */
     statsLabels: {
-      guides: "practical guides",
+      guides: "guías prácticas",
       topics: "temas para explorar",
       author: "autor escribiendo",
       authors: "autores escribiendo",

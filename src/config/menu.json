@@ -4,10 +4,7 @@
       "name": "Inicio",
       "url": "/"
     },
-    {
-      "name": "Nosotros",
-      "url": "/about/"
-    },
+
     {
       "name": "Series",
       "url": "/series/"
@@ -31,8 +28,13 @@
   ],
   "footer": [
     {
-      "name": "Nosotros",
-      "url": "/about/"
+    
+          "name": "Categorías",
+          "url": "/categories/"
+        },
+        {
+          "name": "Etiquetas",
+          "url": "/tags/"
     }
   ]
 }
