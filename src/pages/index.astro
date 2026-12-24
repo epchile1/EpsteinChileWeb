@@ -72,7 +72,8 @@ const { showFeaturedPosts, showTaxonomyCards, showPopularTopics, latest, explore
 >
   <div class="w-full pb-8">
     <!-- Hero Section -->
-    <Hero post={featuredPost} stats={stats} hasLearningPaths={learningPaths.length > 0} />
+    <Hero post={featuredPost} stats={stats} />
+    <!--<Hero post={featuredPost} stats={stats} hasLearningPaths={learningPaths.length > 0} />  -->
 
     <!-- Featured Posts Section (editor's picks, deduped against the hero) -->
     {showFeaturedPosts && <FeaturedPosts posts={pickedPosts} />}
@@ -98,7 +99,7 @@ const { showFeaturedPosts, showTaxonomyCards, showPopularTopics, latest, explore
     )}
 
     <!-- Learning Paths Section (series + top topics, with entry points) -->
-    <LearningPaths paths={learningPaths} />
+  <!--   <LearningPaths paths={learningPaths} /> -->
 
     <!-- Explore Section (compact taxonomy row) -->
     {showTaxonomyCards && (
